@@ -1,2 +1,0 @@
-Extra Menu Models will appear here (I think)
-for those who don't know what the "Menu" is, it's the item in slot 9 when you play Hypixel Skyblock. Without any resource packs, it's a Nether Star, in this pack it's simplified Noobcrew's original SkyBlock island
